@@ -82,5 +82,26 @@
       "schengen": "country-table",
       "gmap": "ourairports"
     }
+  },
+  {
+    "name": "Santiago de Compostela",
+    "code": "SCQ",
+    "date": "2026-11-29",
+    "aiUsed": true,
+    "cityJa": "サンティアゴ・デ・コンポステーラ",
+    "countryJa": "スペイン",
+    "region": "南欧",
+    "schengen": true,
+    "fullJa": "サンティアゴ・デ・コンポステーラ空港",
+    "googleMap": "https://www.google.com/maps/search/Santiago+Rosalia+de+Castro+Airport+SCQ",
+    "sources": {
+      "code": "oaMunicipality+ai-confirmed",
+      "cityJa": "wikipedia",
+      "fullJa": "ai",
+      "country": "country-table",
+      "region": "country-table",
+      "schengen": "country-table",
+      "gmap": "ourairports"
+    }
   }
 ]

@@ -143,6 +143,7 @@
         'Rzeszów': 'RZE',
         'Sandefjord': 'TRF',
         'Santander': 'SDR',
+        'Santiago de Compostela': 'SCQ',
         'Santorini': 'JTR',
         'Sarajevo': 'SJJ',
         'Satu Mare': 'SUJ',
@@ -332,6 +333,7 @@
         'Rzeszów': 'ジェシュフ',
         'Sandefjord': 'サンデフィヨルド',
         'Santander': 'サンタンデール',
+        'Santiago de Compostela': 'サンティアゴ・デ・コンポステーラ',
         'Santorini': 'サントリーニ',
         'Sarajevo': 'サラエボ',
         'Satu Mare': 'サトゥ・マーレ',
@@ -521,6 +523,7 @@
         'Rzeszów': 'ポーランド',
         'Sandefjord': 'ノルウェー',
         'Santander': 'スペイン',
+        'Santiago de Compostela': 'スペイン',
         'Santorini': 'ギリシャ',
         'Sarajevo': 'ボスニア',
         'Satu Mare': 'ルーマニア',
@@ -710,6 +713,7 @@
         'Rzeszów': '東欧',
         'Sandefjord': '北欧',
         'Santander': '南欧',
+        'Santiago de Compostela': '南欧',
         'Santorini': '南欧',
         'Sarajevo': '東欧',
         'Satu Mare': '東欧',
@@ -900,6 +904,7 @@
         'Rzeszów': true,            // ポーランド
         'Sandefjord': true,         // ノルウェー
         'Santander': true,          // スペイン
+        'Santiago de Compostela': true, // スペイン
         'Santorini': true,          // ギリシャ
         'Sarajevo': false,          // ボスニア・ヘルツェゴビナ
         'Satu Mare': true,          // ルーマニア
@@ -953,49 +958,51 @@ Agadir - Milan
 Agadir - Warsaw
 Alexandria - Rome
 Alicante - Belgrade
+Alicante - Budapest
 Alicante - Chisinau
+Alicante - Katowice
+Alicante - Milan
 Alicante - Rome
 Alicante - Venice
+Alicante - Warsaw
 Almeria - Bucharest
 Ancona - Tirana
 Ankara - Budapest
 Asturias - London (LTN)
-Athens - Budapest
 Athens - Chisinau
 Athens - Katowice
 Athens - Kutaisi
 Athens - Larnaca
-Athens - Tirana
+Athens - Tel Aviv
 Athens - Venice
+Bacau - London (LTN)
 Bacau - Rome
-Baku - Bratislava
 Baku - Budapest
 Baku - Rome
-Banja Luka - Basel-Mulhouse
+Banja Luka - Dortmund
 Barcelona - Belgrade
-Barcelona - Bratislava
 Barcelona - Bucharest
 Barcelona - Budapest
 Barcelona - Chisinau
 Barcelona - Gdansk
+Barcelona - Iasi
 Barcelona - Katowice
 Barcelona - Krakow
 Barcelona - Kutaisi
 Barcelona - Larnaca
 Barcelona - London (LTN)
-Barcelona - Milan
 Barcelona - Palermo
 Barcelona - Podgorica
 Barcelona - Rome
 Barcelona - Skopje
-Barcelona - Tirana
+Barcelona - Timisoara
 Barcelona - Turin
 Barcelona - Venice
-Barcelona - Vilnius
 Barcelona - Warsaw
 Barcelona - Wroclaw
 Bari - Bucharest
 Bari - Budapest
+Bari - Craiova
 Bari - Skopje
 Bari - Sofia
 Bari - Timisoara
@@ -1007,7 +1014,6 @@ Basel-Mulhouse - Banja Luka
 Basel-Mulhouse - Belgrade
 Basel-Mulhouse - Bratislava
 Basel-Mulhouse - Bucharest
-Basel-Mulhouse - Budapest
 Basel-Mulhouse - Chisinau
 Basel-Mulhouse - Cluj-Napoca
 Basel-Mulhouse - Iasi
@@ -1028,7 +1034,13 @@ Basel-Mulhouse - Wroclaw
 Belgrade - Alicante
 Belgrade - Barcelona
 Belgrade - Basel-Mulhouse
+Belgrade - Berlin
+Belgrade - Dortmund
+Belgrade - Eindhoven
+Belgrade - Gothenburg
+Belgrade - Hamburg
 Belgrade - Larnaca
+Belgrade - London (LTN)
 Belgrade - Madrid
 Belgrade - Malmö
 Belgrade - Malta
@@ -1044,9 +1056,10 @@ Berlin - Belgrade
 Berlin - Bratislava
 Berlin - Bucharest
 Berlin - Budapest
+Berlin - Chisinau
 Berlin - Cluj-Napoca
-Berlin - Kutaisi
 Berlin - Skopje
+Berlin - Tirana
 Berlin - Tuzla
 Berlin - Varna
 Berlin - Vilnius
@@ -1063,26 +1076,31 @@ Billund - Budapest
 Billund - Gdansk
 Billund - Katowice
 Billund - Tirana
+Birmingham - Craiova
 Bologna - Bucharest
 Bologna - Chisinau
+Bologna - Cluj-Napoca
 Bologna - Iasi
-Bologna - Suceava
 Bologna - Timisoara
 Bologna - Tirana
 Bologna - Warsaw
 Bordeaux - Rome
 Bordeaux - Venice
+Bratislava - Agadir
 Bratislava - Alicante
 Bratislava - Athens
-Bratislava - Baku
 Bratislava - Barcelona
+Bratislava - Basel-Mulhouse
+Bratislava - Berlin
 Bratislava - Hurghada
+Bratislava - Kutaisi
 Bratislava - Larnaca
 Bratislava - Malaga
+Bratislava - Oslo
 Bratislava - Palermo
 Bratislava - Rome
 Bratislava - Skopje
-Bratislava - Tirana
+Bratislava - Tel Aviv
 Bratislava - Tuzla
 Bratislava - Varna
 Bratislava - Yerevan
@@ -1090,40 +1108,66 @@ Brussels Charleroi - Bucharest
 Brussels Charleroi - Budapest
 Brussels Charleroi - Chisinau
 Brussels Charleroi - Cluj-Napoca
+Brussels Charleroi - Kutaisi
+Brussels Charleroi - Pristina
 Brussels Charleroi - Skopje
 Brussels Charleroi - Sofia
-Brussels Charleroi - Târgu-Mures
+Brussels Charleroi - Suceava
 Brussels Charleroi - Timisoara
 Brussels Charleroi - Tirana
 Brussels Charleroi - Warsaw
 Bucharest - Alicante
 Bucharest - Almeria
+Bucharest - Barcelona
+Bucharest - Bari
 Bucharest - Bologna
 Bucharest - Budapest
 Bucharest - Castellon
+Bucharest - Catania
 Bucharest - Chisinau
+Bucharest - Eindhoven
+Bucharest - Frankfurt
+Bucharest - Gran Canaria
 Bucharest - Hamburg
+Bucharest - Krakow
 Bucharest - Larnaca
+Bucharest - Lisbon
+Bucharest - London (LTN)
+Bucharest - Lyon
 Bucharest - Madrid
 Bucharest - Malaga
 Bucharest - Malta
 Bucharest - Marrakech
 Bucharest - Milan
+Bucharest - Nice
+Bucharest - Nuremberg
+Bucharest - Paris
+Bucharest - Pisa
+Bucharest - Porto
+Bucharest - Prague
 Bucharest - Rome
+Bucharest - Santander
+Bucharest - Sevilla
 Bucharest - Stockholm
+Bucharest - Stuttgart
 Bucharest - Tel Aviv
 Bucharest - Tenerife
 Bucharest - Turin
+Bucharest - Valencia
+Bucharest - Venice
 Bucharest - Yerevan
 Bucharest - Zaragoza
 Budapest - Alicante
+Budapest - Ankara
 Budapest - Athens
 Budapest - Baku
 Budapest - Barcelona
 Budapest - Bari
+Budapest - Basel-Mulhouse
 Budapest - Bergen
 Budapest - Berlin
 Budapest - Bilbao
+Budapest - Billund
 Budapest - Brasov
 Budapest - Bucharest
 Budapest - Cairo (Sphinx)
@@ -1131,6 +1175,7 @@ Budapest - Catania
 Budapest - Chisinau
 Budapest - Copenhagen
 Budapest - Dortmund
+Budapest - Eindhoven
 Budapest - Funchal (Madeira)
 Budapest - Gdansk
 Budapest - Gran Canaria
@@ -1145,9 +1190,13 @@ Budapest - Madrid
 Budapest - Malaga
 Budapest - Malta
 Budapest - Marrakech
+Budapest - Marsa Alam
 Budapest - Memmingen
 Budapest - Milan
+Budapest - Naples
+Budapest - Nice
 Budapest - Oslo
+Budapest - Paris
 Budapest - Podgorica
 Budapest - Reykjavik
 Budapest - Rome
@@ -1155,6 +1204,8 @@ Budapest - Sharm El Sheikh
 Budapest - Skopje
 Budapest - Sofia
 Budapest - Stockholm
+Budapest - Stuttgart
+Budapest - Tallinn
 Budapest - Târgu-Mures
 Budapest - Tel Aviv
 Budapest - Tenerife
@@ -1163,6 +1214,7 @@ Budapest - Tirana
 Budapest - Turin
 Budapest - Valencia
 Budapest - Venice
+Budapest - Vilnius
 Budapest - Warsaw
 Budapest - Wroclaw
 Budapest - Yerevan
@@ -1171,19 +1223,22 @@ Cairo (Sphinx) - London (LTN)
 Cairo (Sphinx) - Milan
 Cairo (Sphinx) - Rome
 Castellon - Cluj-Napoca
-Catania - Bucharest
 Catania - Budapest
 Catania - Gdansk
 Catania - Katowice
 Catania - Memmingen
 Catania - Podgorica
 Catania - Porto
+Catania - Prague
 Catania - Sharm El Sheikh
 Catania - Tel Aviv
 Catania - Tirana
+Catania - Vilnius
 Catania - Warsaw
 Chisinau - Alicante
+Chisinau - Athens
 Chisinau - Barcelona
+Chisinau - Basel-Mulhouse
 Chisinau - Berlin
 Chisinau - Bologna
 Chisinau - Bratislava
@@ -1192,25 +1247,41 @@ Chisinau - Bucharest
 Chisinau - Budapest
 Chisinau - Cologne
 Chisinau - Copenhagen
+Chisinau - Dortmund
+Chisinau - Frankfurt
+Chisinau - Hamburg
 Chisinau - Larnaca
+Chisinau - London (LTN)
 Chisinau - Memmingen
 Chisinau - Milan
+Chisinau - Nice
+Chisinau - Nuremberg
 Chisinau - Prague
 Chisinau - Rome
+Chisinau - Sofia
+Chisinau - Stuttgart
+Chisinau - Turin
 Chisinau - Venice
 Chisinau - Verona
 Chisinau - Warsaw
+Cluj-Napoca - Alicante
 Cluj-Napoca - Barcelona
+Cluj-Napoca - Bologna
+Cluj-Napoca - Brussels Charleroi
 Cluj-Napoca - Castellon
 Cluj-Napoca - Dortmund
 Cluj-Napoca - Eindhoven
+Cluj-Napoca - Leeds
 Cluj-Napoca - London (LTN)
 Cluj-Napoca - Madrid
-Cluj-Napoca - Marrakech
+Cluj-Napoca - Malaga
+Cluj-Napoca - Malmö
 Cluj-Napoca - Milan
 Cluj-Napoca - Rome
+Cluj-Napoca - Stuttgart
 Cluj-Napoca - Valencia
 Cluj-Napoca - Venice
+Cluj-Napoca - Zaragoza
 Cologne - Bucharest
 Cologne - Chisinau
 Cologne - Podgorica
@@ -1223,7 +1294,11 @@ Copenhagen - Budapest
 Copenhagen - Chisinau
 Copenhagen - Gdansk
 Copenhagen - Warsaw
+Craiova - Bari
+Craiova - Brussels Charleroi
+Craiova - Dortmund
 Craiova - Madrid
+Craiova - Milan
 Debrecen - Eindhoven
 Debrecen - Istanbul
 Dortmund - Banja Luka
@@ -1231,13 +1306,17 @@ Dortmund - Belgrade
 Dortmund - Brasov
 Dortmund - Bucharest
 Dortmund - Budapest
+Dortmund - Chisinau
 Dortmund - Cluj-Napoca
+Dortmund - Craiova
 Dortmund - Gdansk
+Dortmund - Iasi
 Dortmund - Katowice
 Dortmund - London (LTN)
 Dortmund - Milan
 Dortmund - Niš
 Dortmund - Ohrid
+Dortmund - Olsztyn-Mazury
 Dortmund - Oradea
 Dortmund - Palermo
 Dortmund - Podgorica
@@ -1246,7 +1325,6 @@ Dortmund - Sibiu
 Dortmund - Skopje
 Dortmund - Târgu-Mures
 Dortmund - Timisoara
-Dortmund - Tirana
 Dortmund - Tuzla
 Dortmund - Varna
 Dortmund - Vilnius
@@ -1258,16 +1336,16 @@ Eindhoven - Bucharest
 Eindhoven - Budapest
 Eindhoven - Cluj-Napoca
 Eindhoven - Debrecen
+Eindhoven - Gdansk
+Eindhoven - Iasi
 Eindhoven - Katowice
 Eindhoven - Krakow
 Eindhoven - Skopje
-Eindhoven - Tirana
-Eindhoven - Varna
 Eindhoven - Vilnius
 Eindhoven - Warsaw
 Eindhoven - Wroclaw
 Eindhoven - Yerevan
-Frankfurt - Bucharest
+Frankfurt - Chisinau
 Frankfurt - Kutaisi
 Frankfurt - Skopje
 Frankfurt - Tirana
@@ -1279,8 +1357,7 @@ Funchal (Madeira) - Budapest
 Funchal (Madeira) - Gdansk
 Funchal (Madeira) - Katowice
 Funchal (Madeira) - Warsaw
-Gdansk - Aberdeen
-Gdansk - Alesund
+Gdansk - Agadir
 Gdansk - Alicante
 Gdansk - Athens
 Gdansk - Barcelona
@@ -1292,25 +1369,21 @@ Gdansk - Dortmund
 Gdansk - Eindhoven
 Gdansk - Funchal (Madeira)
 Gdansk - Gothenburg
-Gdansk - Haugesund
 Gdansk - Larnaca
-Gdansk - London (LTN)
+Gdansk - Madrid
 Gdansk - Malaga
 Gdansk - Marsa Alam
 Gdansk - Milan
-Gdansk - Oslo
 Gdansk - Poprad-Tatry
 Gdansk - Reykjavik
 Gdansk - Rome
 Gdansk - Sharm El Sheikh
 Gdansk - Stavanger
-Gdansk - Stockholm
 Gdansk - Tallinn
 Gdansk - Tenerife
 Gdansk - Tromsø
 Gdansk - Turku
 Gdansk - Vilnius
-Genoa - Tirana
 Gothenburg - Belgrade
 Gothenburg - Gdansk
 Gothenburg - Skopje
@@ -1318,29 +1391,39 @@ Gran Canaria - Bucharest
 Gran Canaria - Budapest
 Gran Canaria - Wroclaw
 Granada - London (LTN)
-Gyumri - Larnaca
 Hamburg - Belgrade
+Hamburg - Chisinau
 Hamburg - Gdansk
 Hamburg - Podgorica
 Hamburg - Sofia
 Hamburg - Tirana
+Hamburg - Tuzla
+Hamburg - Yerevan
 Haugesund - Gdansk
 Hurghada - Bratislava
 Hurghada - Budapest
-Hurghada - Katowice
 Hurghada - London (LTN)
+Hurghada - Naples
 Hurghada - Rome
 Hurghada - Sofia
 Hurghada - Warsaw
 Hurghada - Wroclaw
+Iasi - Barcelona
 Iasi - Billund
 Iasi - Bologna
+Iasi - Brussels Charleroi
+Iasi - Dortmund
+Iasi - Eindhoven
 Iasi - Liverpool
+Iasi - London (LTN)
 Iasi - Madrid
 Iasi - Memmingen
 Iasi - Milan
+Iasi - Pisa
 Iasi - Rome
 Iasi - Turin
+Iasi - Valencia
+Iasi - Venice
 Istanbul - Budapest
 Istanbul - Debrecen
 Karlsruhe/Baden-Baden - Belgrade
@@ -1349,16 +1432,19 @@ Karlsruhe/Baden-Baden - Pristina
 Karlsruhe/Baden-Baden - Sibiu
 Karlsruhe/Baden-Baden - Skopje
 Karlsruhe/Baden-Baden - Suceava
+Karlsruhe/Baden-Baden - Timisoara
 Katowice - Agadir
 Katowice - Alicante
 Katowice - Athens
 Katowice - Barcelona
 Katowice - Billund
-Katowice - Catania
 Katowice - Dortmund
+Katowice - Eindhoven
 Katowice - Fuerteventura
 Katowice - Funchal (Madeira)
 Katowice - Hurghada
+Katowice - Kutaisi
+Katowice - Larnaca
 Katowice - Malaga
 Katowice - Malta
 Katowice - Marsa Alam
@@ -1369,10 +1455,15 @@ Katowice - Sharm El Sheikh
 Katowice - Tenerife
 Košice - Rome
 Krakow - Barcelona
+Krakow - Bergen
+Krakow - Bilbao
 Krakow - Bucharest
 Krakow - Budapest
+Krakow - Eindhoven
 Krakow - Larnaca
+Krakow - London (LTN)
 Krakow - Malaga
+Krakow - Marsa Alam
 Krakow - Milan
 Krakow - Nice
 Krakow - Rome
@@ -1383,31 +1474,40 @@ Krakow - Venice
 Krakow - Vilnius
 Kutaisi - Athens
 Kutaisi - Barcelona
+Kutaisi - Berlin
 Kutaisi - Bratislava
+Kutaisi - Brussels Charleroi
 Kutaisi - Budapest
+Kutaisi - Frankfurt
 Kutaisi - Katowice
 Kutaisi - Larnaca
 Kutaisi - Madrid
 Kutaisi - Memmingen
 Kutaisi - Milan
 Kutaisi - Paris
+Kutaisi - Poznan
 Kutaisi - Prague
 Kutaisi - Rome
 Kutaisi - Thessaloniki
 Kutaisi - Venice
+Kutaisi - Vilnius
 Kutaisi - Warsaw
 Larnaca - Athens
 Larnaca - Barcelona
 Larnaca - Belgrade
 Larnaca - Bratislava
 Larnaca - Bucharest
+Larnaca - Budapest
 Larnaca - Chisinau
 Larnaca - Gdansk
 Larnaca - Katowice
 Larnaca - Krakow
 Larnaca - Kutaisi
+Larnaca - London (LTN)
+Larnaca - Madrid
 Larnaca - Milan
 Larnaca - Prague
+Larnaca - Radom
 Larnaca - Rome
 Larnaca - Sofia
 Larnaca - Târgu-Mures
@@ -1416,12 +1516,16 @@ Larnaca - Thessaloniki
 Larnaca - Venice
 Larnaca - Vilnius
 Larnaca - Warsaw
+Larnaca - Wroclaw
 Larnaca - Yerevan
-Leeds - Cluj-Napoca
+Leeds - Bucharest
 Lisbon - Bucharest
+Lisbon - Budapest
 Lisbon - Rome
-Lisbon - Warsaw
+Liverpool - Bucharest
+Liverpool - Iasi
 Ljubljana - Podgorica
+Ljubljana - Skopje
 London (LTN) - Alicante
 London (LTN) - Asturias
 London (LTN) - Barcelona
@@ -1433,15 +1537,15 @@ London (LTN) - Budapest
 London (LTN) - Cairo (Sphinx)
 London (LTN) - Chisinau
 London (LTN) - Cluj-Napoca
-London (LTN) - Constanta
+London (LTN) - Craiova
 London (LTN) - Debrecen
+London (LTN) - Dortmund
 London (LTN) - Gdansk
 London (LTN) - Granada
 London (LTN) - Hurghada
 London (LTN) - Iasi
 London (LTN) - Katowice
 London (LTN) - Kaunas
-London (LTN) - Košice
 London (LTN) - Krakow
 London (LTN) - Larnaca
 London (LTN) - Lublin
@@ -1451,11 +1555,10 @@ London (LTN) - Malaga
 London (LTN) - Milan
 London (LTN) - Plovdiv
 London (LTN) - Podgorica
+London (LTN) - Poprad-Tatry
 London (LTN) - Poznan
 London (LTN) - Prague
-London (LTN) - Pristina
 London (LTN) - Rome
-London (LTN) - Sarajevo
 London (LTN) - Sevilla
 London (LTN) - Sharm El Sheikh
 London (LTN) - Sofia
@@ -1468,12 +1571,12 @@ London (LTN) - Turin
 London (LTN) - Valencia
 London (LTN) - Varna
 London (LTN) - Venice
+London (LTN) - Vilnius
 London (LTN) - Warsaw
 London (LTN) - Wroclaw
 London (LTN) - Yerevan
 Lublin - London (LTN)
 Lyon - Bucharest
-Lyon - Krakow
 Lyon - London (LTN)
 Lyon - Tirana
 Lyon - Warsaw
@@ -1481,33 +1584,31 @@ Maastricht - Podgorica
 Maastricht - Tuzla
 Madrid - Belgrade
 Madrid - Bucharest
+Madrid - Budapest
 Madrid - Craiova
 Madrid - Gdansk
 Madrid - Kutaisi
 Madrid - Larnaca
-Madrid - London (LTN)
 Madrid - Milan
 Madrid - Pisa
 Madrid - Rome
-Madrid - Sibiu
 Madrid - Skopje
-Madrid - Timisoara
+Madrid - Turin
 Madrid - Venice
-Malaga - Bratislava
 Malaga - Budapest
-Malaga - Cluj-Napoca
+Malaga - Gdansk
 Malaga - Katowice
-Malaga - Milan
+Malaga - Krakow
 Malaga - Rome
 Malaga - Sofia
 Malaga - Tirana
 Malaga - Turin
 Malaga - Venice
 Malmö - Belgrade
-Malmö - Cluj-Napoca
 Malmö - Podgorica
 Malmö - Skopje
 Malmö - Tirana
+Malmö - Tuzla
 Malta - Belgrade
 Malta - Bucharest
 Malta - Budapest
@@ -1526,45 +1627,49 @@ Marrakech - Sofia
 Marrakech - Warsaw
 Marsa Alam - Budapest
 Marsa Alam - Gdansk
+Marsa Alam - Krakow
 Marsa Alam - Milan
 Marsa Alam - Rome
 Marsa Alam - Warsaw
 Memmingen - Belgrade
-Memmingen - Brasov
 Memmingen - Bucharest
 Memmingen - Budapest
 Memmingen - Catania
 Memmingen - Chisinau
 Memmingen - Cluj-Napoca
 Memmingen - Iasi
+Memmingen - Kutaisi
 Memmingen - Niš
 Memmingen - Ohrid
 Memmingen - Podgorica
+Memmingen - Pristina
 Memmingen - Sibiu
 Memmingen - Skopje
 Memmingen - Sofia
 Memmingen - Suceava
 Memmingen - Târgu-Mures
 Memmingen - Timisoara
-Memmingen - Tirana
+Memmingen - Tuzla
+Memmingen - Varna
 Memmingen - Yerevan
+Milan - Agadir
 Milan - Alicante
 Milan - Barcelona
 Milan - Belgrade
+Milan - Bilbao
 Milan - Bucharest
 Milan - Budapest
 Milan - Chisinau
 Milan - Cluj-Napoca
 Milan - Craiova
-Milan - Dortmund
 Milan - Gdansk
 Milan - Iasi
+Milan - Krakow
 Milan - Kutaisi
 Milan - Larnaca
 Milan - London (LTN)
 Milan - Madrid
 Milan - Malaga
-Milan - Marrakech
 Milan - Marsa Alam
 Milan - Oradea
 Milan - Podgorica
@@ -1573,6 +1678,7 @@ Milan - Reykjavik
 Milan - Santander
 Milan - Sevilla
 Milan - Sharm El Sheikh
+Milan - Skopje
 Milan - Suceava
 Milan - Târgu-Mures
 Milan - Tel Aviv
@@ -1583,9 +1689,14 @@ Milan - Valencia
 Milan - Varna
 Milan - Warsaw
 Milan - Zaragoza
-Nice - Belgrade
-Nice - Bucharest
+Naples - Budapest
+Naples - Hurghada
+Naples - Sharm El Sheikh
+Naples - Sofia
+Naples - Tel Aviv
+Naples - Yerevan
 Nice - Budapest
+Nice - Chisinau
 Nice - Krakow
 Nice - Rome
 Nice - Sofia
@@ -1595,10 +1706,11 @@ Niš - Basel-Mulhouse
 Niš - Dortmund
 Nuremberg - Brasov
 Nuremberg - Bucharest
+Nuremberg - Chisinau
 Nuremberg - Cluj-Napoca
 Nuremberg - Sibiu
-Nuremberg - Skopje
-Nuremberg - Tirana
+Ohrid - Basel-Mulhouse
+Ohrid - Dortmund
 Ohrid - Memmingen
 Olsztyn-Mazury - Dortmund
 Oradea - Dortmund
@@ -1611,44 +1723,43 @@ Oslo - Gdansk
 Oslo - Krakow
 Oslo - Palanga
 Oslo - Rome
-Oslo - Skopje
 Oslo - Szczecin
 Oslo - Warsaw
+Palanga - Oslo
 Palermo - Barcelona
+Palermo - Bratislava
 Palermo - Dortmund
 Palermo - Marrakech
 Palermo - Prague
 Palermo - Sharm El Sheikh
 Palermo - Sofia
-Palermo - Tel Aviv
 Palermo - Tirana
 Palermo - Warsaw
-Paphos - Warsaw
 Paris - Belgrade
+Paris - Bucharest
 Paris - Budapest
 Paris - Chisinau
-Paris - Cluj-Napoca
 Paris - Iasi
 Paris - Kutaisi
 Paris - Podgorica
 Paris - Rome
 Paris - Skopje
 Paris - Târgu-Mures
-Paris - Tirana
 Paris - Warsaw
+Paris - Yerevan
 Perugia - Tirana
-Pescara - Tirana
 Pisa - Iasi
 Pisa - Madrid
 Pisa - Tirana
 Pisa - Warsaw
-Plovdiv - London (LTN)
 Podgorica - Barcelona
 Podgorica - Basel-Mulhouse
 Podgorica - Budapest
 Podgorica - Catania
 Podgorica - Cologne
 Podgorica - Dortmund
+Podgorica - Hamburg
+Podgorica - Karlsruhe/Baden-Baden
 Podgorica - Ljubljana
 Podgorica - London (LTN)
 Podgorica - Maastricht
@@ -1667,7 +1778,6 @@ Porto - Rome
 Porto - Warsaw
 Poznan - Basel-Mulhouse
 Poznan - Kutaisi
-Poznan - London (LTN)
 Prague - Bucharest
 Prague - Catania
 Prague - Chisinau
@@ -1683,8 +1793,9 @@ Prague - Tirana
 Prague - Vilnius
 Prague - Yerevan
 Pristina - Basel-Mulhouse
-Pristina - Bratislava
+Pristina - Dortmund
 Pristina - Karlsruhe/Baden-Baden
+Pristina - Milan
 Pristina - Rome
 Radom - Larnaca
 Reykjavik - Budapest
@@ -1715,6 +1826,8 @@ Rome - Hurghada
 Rome - Katowice
 Rome - Košice
 Rome - Krakow
+Rome - Kutaisi
+Rome - Larnaca
 Rome - Lisbon
 Rome - London (LTN)
 Rome - Madrid
@@ -1724,76 +1837,94 @@ Rome - Marrakech
 Rome - Marsa Alam
 Rome - Nice
 Rome - Oradea
+Rome - Oslo
 Rome - Paris
 Rome - Podgorica
 Rome - Porto
+Rome - Prague
 Rome - Pristina
 Rome - Sarajevo
 Rome - Sevilla
 Rome - Sharm El Sheikh
 Rome - Sibiu
-Rome - Skopje
 Rome - Suceava
 Rome - Tallinn
 Rome - Tel Aviv
 Rome - Tenerife
-Rome - Timisoara
 Rome - Tirana
 Rome - Valencia
 Rome - Varna
 Rome - Warsaw
+Rome - Yerevan
 Rome - Zaragoza
 Rzeszów - Rome
 Santander - Milan
-Sarajevo - London (LTN)
+Santiago de Compostela - Warsaw
+Sarajevo - Rome
+Satu Mare - London (LTN)
+Sevilla - London (LTN)
 Sevilla - Milan
 Sevilla - Rome
-Sevilla - Venice
 Sevilla - Warsaw
 Sharm El Sheikh - Budapest
 Sharm El Sheikh - Catania
 Sharm El Sheikh - Gdansk
+Sharm El Sheikh - Katowice
 Sharm El Sheikh - London (LTN)
 Sharm El Sheikh - Milan
+Sharm El Sheikh - Naples
 Sharm El Sheikh - Palermo
 Sharm El Sheikh - Rome
 Sharm El Sheikh - Sofia
 Sharm El Sheikh - Turin
 Sharm El Sheikh - Venice
 Sharm El Sheikh - Warsaw
-Sibiu - Dortmund
 Sibiu - Karlsruhe/Baden-Baden
 Sibiu - London (LTN)
+Sibiu - Madrid
 Sibiu - Memmingen
 Sibiu - Nuremberg
+Sibiu - Rome
+Skopje - Barcelona
 Skopje - Bari
+Skopje - Basel-Mulhouse
+Skopje - Berlin
 Skopje - Bologna
 Skopje - Brussels Charleroi
 Skopje - Budapest
+Skopje - Cologne
+Skopje - Dortmund
 Skopje - Eindhoven
-Skopje - Karlsruhe/Baden-Baden
+Skopje - Frankfurt
+Skopje - Gothenburg
 Skopje - Ljubljana
 Skopje - Madrid
 Skopje - Malmö
 Skopje - Malta
+Skopje - Memmingen
 Skopje - Milan
 Skopje - Paris
 Skopje - Prague
+Skopje - Rome
 Skopje - Stockholm
 Skopje - Venice
 Sofia - Barcelona
 Sofia - Bari
+Sofia - Basel-Mulhouse
+Sofia - Berlin
 Sofia - Budapest
 Sofia - Chisinau
 Sofia - Hurghada
 Sofia - Larnaca
 Sofia - Madrid
 Sofia - Malaga
+Sofia - Marrakech
+Sofia - Memmingen
 Sofia - Milan
+Sofia - Naples
 Sofia - Nice
 Sofia - Palermo
 Sofia - Paris
-Sofia - Prague
 Sofia - Rome
 Sofia - Sharm El Sheikh
 Sofia - Tel Aviv
@@ -1809,8 +1940,12 @@ Stuttgart - Budapest
 Stuttgart - Chisinau
 Stuttgart - Skopje
 Stuttgart - Sofia
+Stuttgart - Tirana
+Suceava - Bologna
 Suceava - Dortmund
 Suceava - London (LTN)
+Suceava - Memmingen
+Suceava - Milan
 Suceava - Rome
 Suceava - Venice
 Szczecin - Bergen
@@ -1822,24 +1957,28 @@ Tallinn - Venice
 Tallinn - Vilnius
 Tallinn - Warsaw
 Târgu-Mures - Basel-Mulhouse
+Târgu-Mures - Brussels Charleroi
 Târgu-Mures - Budapest
 Târgu-Mures - Dortmund
 Târgu-Mures - Larnaca
+Târgu-Mures - London (LTN)
+Târgu-Mures - Memmingen
 Târgu-Mures - Milan
-Târgu-Mures - Paris
 Târgu-Mures - Rome
 Tel Aviv - Athens
 Tel Aviv - Bratislava
 Tel Aviv - Bucharest
+Tel Aviv - Budapest
 Tel Aviv - Catania
 Tel Aviv - Krakow
 Tel Aviv - Larnaca
 Tel Aviv - London (LTN)
 Tel Aviv - Milan
-Tel Aviv - Palermo
+Tel Aviv - Naples
 Tel Aviv - Rome
 Tel Aviv - Sofia
 Tel Aviv - Venice
+Tel Aviv - Vilnius
 Tel Aviv - Warsaw
 Tenerife - Bucharest
 Tenerife - Budapest
@@ -1848,26 +1987,31 @@ Tenerife - Katowice
 Tenerife - Milan
 Tenerife - Rome
 Tenerife - Warsaw
-Thessaloniki - Budapest
 Thessaloniki - Kutaisi
 Thessaloniki - Larnaca
 Timisoara - Barcelona
 Timisoara - Bari
+Timisoara - Brussels Charleroi
+Timisoara - London (LTN)
 Timisoara - Madrid
 Timisoara - Memmingen
 Timisoara - Milan
+Timisoara - Paris
 Tirana - Ancona
+Tirana - Athens
 Tirana - Barcelona
 Tirana - Bari
-Tirana - Berlin
 Tirana - Billund
+Tirana - Bologna
+Tirana - Bratislava
 Tirana - Brussels Charleroi
 Tirana - Budapest
 Tirana - Catania
 Tirana - Cologne
 Tirana - Dortmund
+Tirana - Eindhoven
 Tirana - Frankfurt
-Tirana - Hamburg
+Tirana - Karlsruhe/Baden-Baden
 Tirana - Lyon
 Tirana - Madrid
 Tirana - Malaga
@@ -1875,15 +2019,17 @@ Tirana - Malmö
 Tirana - Malta
 Tirana - Memmingen
 Tirana - Milan
+Tirana - Palermo
 Tirana - Paris
 Tirana - Perugia
+Tirana - Pisa
 Tirana - Prague
 Tirana - Rome
 Tirana - Stockholm
-Tirana - Stuttgart
 Tirana - Trieste
 Tirana - Turin
 Tirana - Venice
+Tirana - Verona
 Tromsø - Gdansk
 Tromsø - London (LTN)
 Turin - Barcelona
@@ -1895,7 +2041,7 @@ Turin - London (LTN)
 Turin - Madrid
 Turin - Malaga
 Turin - Sharm El Sheikh
-Turin - Tirana
+Turin - Valencia
 Turku - Gdansk
 Tuzla - Berlin
 Tuzla - Bratislava
@@ -1903,7 +2049,7 @@ Tuzla - Cologne
 Tuzla - Frankfurt
 Tuzla - Memmingen
 Valencia - Brasov
-Valencia - Iasi
+Valencia - Cluj-Napoca
 Valencia - Krakow
 Valencia - Milan
 Valencia - Rome
@@ -1912,23 +2058,25 @@ Valencia - Turin
 Valencia - Venice
 Varna - Basel-Mulhouse
 Varna - Berlin
-Varna - Milan
 Varna - Rome
+Venice - Alicante
 Venice - Athens
 Venice - Barcelona
 Venice - Bilbao
+Venice - Bordeaux
 Venice - Bucharest
 Venice - Budapest
 Venice - Chisinau
 Venice - Iasi
 Venice - Krakow
+Venice - Kutaisi
+Venice - Larnaca
 Venice - London (LTN)
 Venice - Madrid
 Venice - Malaga
-Venice - Sevilla
 Venice - Sharm El Sheikh
 Venice - Skopje
-Venice - Tallinn
+Venice - Suceava
 Venice - Tel Aviv
 Venice - Tirana
 Venice - Valencia
@@ -1958,17 +2106,14 @@ Warsaw - Bari
 Warsaw - Bilbao
 Warsaw - Bologna
 Warsaw - Bratislava
-Warsaw - Brussels Charleroi
-Warsaw - Bucharest
 Warsaw - Budapest
 Warsaw - Catania
-Warsaw - Copenhagen
+Warsaw - Eindhoven
 Warsaw - Fuerteventura
 Warsaw - Funchal (Madeira)
 Warsaw - Kutaisi
 Warsaw - Larnaca
 Warsaw - Lisbon
-Warsaw - London (LTN)
 Warsaw - Lyon
 Warsaw - Madrid
 Warsaw - Malaga
@@ -1976,33 +2121,37 @@ Warsaw - Malta
 Warsaw - Marrakech
 Warsaw - Milan
 Warsaw - Nice
-Warsaw - Oslo
 Warsaw - Paris
 Warsaw - Pisa
 Warsaw - Porto
 Warsaw - Reykjavik
 Warsaw - Rome
 Warsaw - Sevilla
-Warsaw - Sofia
 Warsaw - Stockholm
 Warsaw - Tallinn
 Warsaw - Tel Aviv
 Warsaw - Tenerife
 Warsaw - Venice
 Wroclaw - Barcelona
-Wroclaw - Basel-Mulhouse
+Wroclaw - Bari
 Wroclaw - Budapest
 Wroclaw - Dortmund
 Wroclaw - Eindhoven
 Wroclaw - Gran Canaria
 Wroclaw - Hurghada
 Wroclaw - Larnaca
+Wroclaw - Reykjavik
 Yerevan - Bari
-Yerevan - Bucharest
+Yerevan - Bratislava
 Yerevan - Budapest
+Yerevan - Dortmund
+Yerevan - Eindhoven
+Yerevan - Hamburg
 Yerevan - Larnaca
 Yerevan - London (LTN)
 Yerevan - Memmingen
+Yerevan - Milan
+Yerevan - Naples
 Yerevan - Paris
 Yerevan - Prague
 Yerevan - Rome
@@ -2171,6 +2320,7 @@ Zaragoza - Rome`
         'Rzeszów': 'https://www.google.com/maps/search/Rzesz%C3%B3w+Airport+RZE',
         'Sandefjord': 'https://www.google.com/maps/search/Sandefjord+Airport+Torp+TRF',
         'Santander': 'https://www.google.com/maps/search/Santander+Airport+SDR',
+        'Santiago de Compostela': 'https://www.google.com/maps/search/Santiago+Rosalia+de+Castro+Airport+SCQ',
         'Santorini': 'https://www.google.com/maps/search/Santorini+International+Airport+JTR',
         'Sarajevo': 'https://www.google.com/maps/search/Sarajevo+International+Airport+SJJ',
         'Satu Mare': 'https://www.google.com/maps/search/Satu+Mare+International+Airport+SUJ',
@@ -2363,6 +2513,7 @@ Zaragoza - Rome`
         'RMO': 'キシナウ国際空港',
         'RZE': 'ジェシュフ＝ヤションカ空港',
         'SBZ': 'シビウ国際空港',
+        'SCQ': 'サンティアゴ・デ・コンポステーラ空港',
         'SCV': 'スチャヴァ空港',
         'SDR': 'サンタンデール空港',
         'SJJ': 'サラエボ国際空港',
